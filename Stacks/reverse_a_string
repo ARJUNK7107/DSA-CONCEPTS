@@ -1,0 +1,11 @@
+# REVERSE A STRING USING STACK 
+
+s = "Hello World"
+stack = []
+for i in s:
+    stack.append(i)
+
+res = ""
+while stack:
+    res += stack.pop()
+print(res)
